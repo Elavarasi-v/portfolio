@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="StyleSheet" href="Style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Portfolio</title>
+    <style>
+    body{
+  background-color: #0F172A;
+}
+h1{
+  color: #38BDF8;
+}
+.div{
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  
+}
+
+  .div span{
+    font-size: 35px;
+    /* font-weight: bold; */
+    color: #38BDF8;
+    font-family:'Brush Script MT', cursive;
+
+  }
+  
+
+
+.link{
+  display:flex;
+  list-style-type: none;
+  gap:50px;
+}
+a{
+  text-decoration: none;  
+  color:#A1A1AA;
+}
+
+
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  padding: 50px 10px;
+  max-width: 1100px;
+  margin: 0 auto; 
+  flex-wrap: wrap;
+} 
+.home-1 {
+  flex: 1;
+  color:#38BDF8;
+}
+  
+
+span{
+  color:white;
+  font-size:20px;
+}
+.para{
+  color:white;
+  font-size:20px;
+
+}
+   
+.home-2{
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.home-2 img {
+  width: 300px;
+  height: 380px;
+  border-radius: 60%;
+  object-fit: cover;
+  border: 4px solid #38BDF8;
+    
+}
+
+#about {
+  padding: 50px 20px;
+  color: white;
+  text-align:center;
+}
+
+h2 {
+  text-align:center;
+  font-size: 30px;
+  margin-bottom: 40px; 
+  color: #38BDF8;  
+    
+}
+
+.education {
+  background-color: #1E1B4B;
+  padding: 4px;
+  margin-bottom: 20px;
+  border-radius: 50px;
+  display: block;  
+  width: 50%; 
+  margin:20px auto; 
+}
+
+
+
+.education h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+    
+}
+
+.education p {
+  font-size:15px;
+  margin: 5px 0;
+}
+
+.education strong {
+  color: #38BDF8; 
+}
+
+
+
+.icons {
+  background-color: #1E1B4B;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  
+}
+
+.icons i {
+  font-size: 50px;
+  
+}
+
+.skill-box p {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #F1F5F9;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  text-align: center;
+  justify-items: center;
+  padding: 30px;
+  border: 2px solid #38BDF8; /* blue border around all icons */
+  border-radius: 20px;
+  max-width: 500px; 
+  max-height: 400px;
+  margin: 0 auto;
+  
+}
+
+
+#project {
+  padding: 60px 30px;
+}
+
+
+
+.projects {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 50px;
+}
+
+.project-card {
+  border-radius: 16px;
+  overflow: auto;
+  width: 320px;
+  height: 420px;
+   
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 30px rgba(56, 189, 248, 0.2);
+}
+
+.project-card img {
+  
+  width: 100%;
+  height: 180px;
+  
+}
+
+.project-card h3 {
+  margin: 15px 15px 5px;
+  font-size: 22px;
+  color:#38BDF8 ; 
+}
+
+.project-card p {
+  font-size: 14px;
+  margin: 5px 15px 15px;
+  color: white;
+  
+}
+
+.project-card i {
+  font-size: 24px;
+  margin-right: 10px;
+  margin-left: 10px;
+}
+
+.footer{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:30px;
+  
+}
+.foot{
+  flex:1;
+  
+  
+}
+.foot1{
+  flex:1;
+}
+h3{
+  color:#38BDF8;
+  font-size:25px;
+}
+.foot1 i{
+  color:blueviolet;
+}
+
+
+
+
+
+
+
+
+#certifications {
+    padding: 40px 20px;
+    color: white;
+    text-align: center;
+}
+
+
+
+.cert-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.cert-card {
+    border: 1px solid #38BDF8;
+    border-radius: 15px;
+    padding: 20px;
+    width: 280px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cert-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(0, 255, 153, 0.4);
+}
+
+
+
+.cert-card p {
+    color: #cbd5e1;
+    margin: 5px 0;
+}
+
+.cert-card a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #ec0b86;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.cert-card a:hover {
+    text-decoration: underline;
+}
+</style>
+   
+</head>
+<body>
+    <header class="header">
+        <div class="div">
+            
+            <h1><span>Elavarasi</span></h1>
+            <ul class="link">
+                <li><a href="#port">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#project">Projects</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+
+
+    <section class="home" id="port">
+        <div class="home-1">
+            <h2>Explore My Portfolio</h2>
+            <p>I'm Elavarsi Vadivel,<span> a passionate Web Developer ,Bringing design to life through code.</span>.</p>
+            <p class="para">To pursue a career as a Full Stack Developer, 
+                where I can design and develop scalable web applications, 
+                contribute across both front-end and back-end technologies, and continuously grow through real-world problem solving and collaboration.</p>
+        </div>
+        <div class="home-2">
+            <img src="WhatsApp Image 2025-11-26 at 7.04.00 AM.jpeg" alt="ela's img">
+        </div>
+    </section>
+
+
+
+    
+    <section id="about">
+        
+        <h2>Educational Qualifications</h2>
+        
+        <div class="education">
+            <h3>BE – Computer Science Engineering</h3>
+            <p><strong>Adhi College of Engineering and Technology</strong></p>
+            <p>2021 – 2025</p>
+            <p><strong>CGPA:</strong>8.45</p>
+        </div>
+        <div class="education">
+            <h3>Higher Secondary (12th Bio-Maths)</h3>
+            <p><strong>Government Higher Secondary School</strong></p>
+            <p><strong>Completion Year: </strong>2021</p>
+            <p><strong>Percentage:</strong> 90%</p>
+        </div>
+              
+        <div class="education">
+            <h3>Secondary School (10th Grade)</h3>
+            <p><strong>Government Higher Secondary School</strong></p>
+            <p><strong>Completion Year:</strong> 2019</p>
+            <p><strong>Percentage:</strong> 89%</p>
+        </div>
+    </section>
+
+    
+
+    <section class="skills" id="skills">
+        <h2>Skills</h2>
+        <div class="container">
+            <div class="skill-box">
+                <div class="icons"><i class="fab fa-java" style="color:#007396;"></i></div>
+                <p>Java</p>
+            </div>
+            <div class="skill-box">
+                <div class="icons"><i class="fab fa-html5" style="color: coral;"></i></div>
+                <p>HTML</p>
+            </div>
+            <div class="skill-box">
+                <div class="icons"><i class="fab fa-css3-alt" style="color:#2965f1;"></i></div>
+                <p>CSS</p>
+            </div>
+            <div class="skill-box">
+                <div class="icons"><i class="fab fa-js" style="color:#f7df1e;"></i></div>
+                <p>Javascript</p>
+            </div>
+            <div class="skill-box">
+                <div class="icons"><i class="fab fa-bootstrap"style="color:#563d7c;"></i></div>
+                <p>Bootstrap</p>
+            </div>
+            <div class="skill-box">
+                <div class="icons"><i class="fab fa-react" style="color:#61dafb;"></i></div>
+                <p>React(Learning)</p>
+            </div>
+            <div class="skill-box">
+                <div class="icons"><i class="fas fa-database"style="color:#47a248;"></i></div>
+                <p>Mysql</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="project">
+        <h2>Projects</h2>
+        <div class="projects">
+            <div class="project-card">
+                <img src="prdective.jpg"alt="project img">
+                <div>
+                    <h3>Predictive Modelling for Network Thread Detection Using AI&ML Technique</h3>
+                    <div>
+                        <p>Using</p>
+                        <i class="fa-brands fa-python" style="color: #007396;"></i>"
+
+                    </div>
+                    <p>This project uses AI/ML to predict network threats by analyzing traffic patterns, detecting anomalies, and identifying intrusions in real time, improving security through early alerts and reduced false positives.
+</p>
+                    
+                    
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="event.jpg"alt="project img">
+                <div>
+                    <h3>Event Registration Website </h3>
+                    <div>
+                        <p>Using</p>
+                        <i class="fab fa-html5" style="color: #e34c26;"></i>
+                        <i class="fab fa-css3-alt" style="color: #264de4;"></i>
+                        
+
+
+                    </div>
+                    <p>This project creates an Event Registration Website using HTML and CSS, allowing users to view event details, fill registration forms, and receive confirmation. It focuses on clean design, usability, and responsive layout.
+</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section id="certifications">
+    <h2>Certifications</h2>
+    <div class="cert-container">
+        <div class="cert-card">
+            <h3> Java Programing  Certificate</h3>
+            <p>Issued by: Silicon software Servies</p>
+            <p>Date: June 2024</p>
+            <a href="https://drive.google.com/file/d/1c_pdZ-mZDKB88p5DTNvpjtm3k3pV1Ycg/view?usp=drivesdk" target="_blank">
+                View Certificate
+            </a>
+        </div>
+        
+        <div class="cert-card">
+            <h3> Design Thinking Workshop</h3>
+            <p>Issued by: Madras Institute of Technology,Anna University</p>
+            <p>Date:14 April 2023</p>
+            <a href="https://drive.google.com/file/d/1ffIPbtz0erM6OsiHjMpYVIwIg_VCKE0c/view?usp=drivesdk" target="_blank">
+                 View Certificate
+            </a>
+        </div>
+
+        <div class="cert-card">
+            <h3>Symposium in Interrupt'23</h3>
+            <p>Issued by: Sri Venkateswara College of Engineering</p>
+            <p>Date: 31 March 2023</p>
+            <a href="https://drive.google.com/file/d/1ffIPbtz0erM6OsiHjMpYVIwIg_VCKE0c/view?usp=drivesdk" target="_blank">
+                </i> View Certificate
+            </a>
+        </div>
+        
+    </div>
+</section>
+
+
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <div class="footer">
+            <div class="foot">
+                <img src="personal 2.jpg" width="300" height="200" alt="gif">
+            </div>
+            <div class="foot1">
+                <h3 ><i class="fa fa-envelope" aria-hidden="true"></i> Email</h3>
+                <a href="mailto:elavarasivadivel2003@gmail.com">elavarasivadivel2003@gmail.com</a>
+                <h3><i class="fa fa-phone" aria-hidden="true"></i> Phone No</h3>
+                <a href="tel:9345496770">9345496770</a>
+                <h3><i class="fa-brands fa-github"></i> Github</h3>
+                <a href="https://github.com/Elavarasi-v">https://github.com/Elavarasi-v</a>
+                <h3><i class='fab fa-linkedin-in'></i> Linkedin</h3>
+                <a href="https://www.linkedin.com/in/elavarasi-vadivel-9b43bb326?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">Elavarasi/linkedin</a>
+                <h3><i class="fa fa-file" aria-hidden="true"></i> Resume</h3>
+                <a href="resume.pdf" download>Download Resume</a>
+            </div>
+        </div>
+    </section>
+        
+
+
+  
+    
+</body>
+</html>
